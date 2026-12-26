@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Imam Qurtubi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="index.html">Qur<span>tubi</span></a>
+    <a class="btn" href="#form">Send a message</a>
+  </header>
+
+  <section class="hero">
+    <h1>Let’s talk about your <mark>next needs.</mark></h1>
+    <p>Fill in the 2-step form below to ask about my project, collaboration or study.</p>
+  </section>
+
+  <main>
+    <article class="card person">
+      <div class="avatar">IQ</div>
+      <div>
+        <span class="pill">Web development</span>
+        <h3>Imam Qurtubi</h3>
+        <small>Junior developer and agricultural engineering student</small>
+      </div>
+      <p>You will be speaking directly with me.</p>
+    </article>
+
+    <article class="card">
+      <span class="pill">What happens next</span>
+      <h2>Simple and friendly</h2>
+      <ul>
+        <li>I read your message</li>
+        <li>I reply by email</li>
+        <li>We agree on the next step</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h2>Reach me directly</h2>
+      <p>Email: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+      <p>Location: Ghana</p>
+    </article>
+
+    <form class="card" id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <p class="step-label" id="stepLabel">Step 1 of 2: About you</p>
+      <h2>Start a conversation</h2>
+      <div class="progress"><i class="on"></i><i id="bar2"></i></div>
+
+      <fieldset id="step1">
+        <label>Your name *<input name="name" placeholder="Ama Mensah" required></label>
+        <label>Organisation (or Individual) *<input name="organisation" placeholder="Individual" required></label>
+        <label>Email address *<input type="email" name="email" placeholder="ama@example.com" required></label>
+        <label>Topic
+          <select name="topic">
+            <option>Website project</option>
+            <option>Collaboration</option>
+            <option>Study question</option>
+          </select>
+        </label>
+        <button type="button" class="submit" id="next">Continue</button>
+      </fieldset>
+
+      <fieldset id="step2" hidden>
+        <label>Your message *<textarea name="message" rows="5"></textarea></label>
+        <button type="submit" class="submit" id="send">Send message</button>
+        <button type="button" class="back" id="back">Back</button>
+      </fieldset>
+
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p class="logo">Qur<span>tubi</span></p>
+    <h2>Have an idea? Let’s collaborate.</h2>
+    <a class="btn" href="#form">Send a message</a>
+    <p><a href="https://github.com/Nurideen-01">GitHub</a></p>
+    <small>© 2026 Imam Qurtubi</small>
+  </footer>
+
+  <nav class="bottom">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#skills">Skills</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <script src="contact.js"></script>
+</body>
+</html>
