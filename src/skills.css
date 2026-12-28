@@ -1,0 +1,73 @@
+/* ===== 1. INTRO ===== */
+.skills-intro {
+    text-align: center;
+    background: #e8f0fe;
+}
+
+.skills-intro h1 {
+    font-size: 2.5rem;
+}
+
+.skills-intro span {
+    color: #1d4ed8;
+}
+
+/* ===== 2. CARD LAYOUT ===== */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.skill-box {
+    flex: 1 1 280px;
+    max-width: 360px;
+    padding: 1.25rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-5px);
+}
+
+.skill-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.skill-box h2 {
+    color: #1e3a8a;
+    margin-bottom: 0.5rem;
+}
+
+/* ===== 3. BOTTOM AND NAVBAR ===== */
+.skills-end {
+    text-align: center;
+    background: #eef2f7;
+}
+
+.nav-links a.current {
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+}
